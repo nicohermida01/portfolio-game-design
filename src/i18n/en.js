@@ -198,7 +198,7 @@ export default {
     workSub: "Built end to end — product, architecture, code, deploy.",
     workExperience: "Work experience",
     screenshot: "screenshot",
-    footerTagline: "La Plata, Argentina · MMXXVI",
+    footerTagline: "La Plata, Argentina",
 
     switchTo3d: "Switch to 3D game mode",
     switchToPage: "Switch to page mode",

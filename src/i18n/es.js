@@ -192,7 +192,7 @@ export default {
     workSub: "Construidos de punta a punta — producto, arquitectura, código, deploy.",
     workExperience: "Experiencia laboral",
     screenshot: "captura",
-    footerTagline: "La Plata, Argentina · MMXXVI",
+    footerTagline: "La Plata, Argentina",
 
     switchTo3d: "Cambiar al modo juego 3D",
     switchToPage: "Cambiar al modo página",

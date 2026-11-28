@@ -305,7 +305,9 @@ export default function PagePortfolio() {
           <span>
             {profile.name} — {profile.role}
           </span>
-          <span>{ui.footerTagline}</span>
+          <span>
+            {ui.footerTagline} · {new Date().getFullYear()}
+          </span>
         </footer>
       </div>
     </main>
