@@ -40,7 +40,7 @@ function makeRingAlpha() {
 }
 
 export default function WaterRings() {
-  const alphaMap = useMemo(makeRingAlpha, []);
+  const alphaMap = useMemo(() => makeRingAlpha(), []);
 
   const rings = useMemo(
     () =>
