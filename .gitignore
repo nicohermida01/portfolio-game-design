@@ -7,3 +7,7 @@ dist-ssr
 
 # tooling cache
 .atl/
+
+# personal Claude Code setup
+CLAUDE.local.md
+.claude/
